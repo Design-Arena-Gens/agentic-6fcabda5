@@ -1,0 +1,26 @@
+:root{ --bg: #0b0f17; --card: #121826; --text: #e5e7eb; --muted:#9ca3af; --accent:#6ee7b7; --accent2:#60a5fa; }
+*{ box-sizing: border-box }
+html,body{ padding:0; margin:0; background: var(--bg); color: var(--text); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, Ubuntu, Cantarell, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+.container{ max-width: 980px; margin: 0 auto; padding: 24px; }
+.header{ display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom: 20px; }
+.brand{ display:flex; align-items:center; gap:12px; }
+.logo{ width:36px; height:36px; border-radius:8px; background: linear-gradient(135deg, var(--accent), var(--accent2)); box-shadow: 0 8px 24px rgba(96,165,250,.35); }
+.title{ font-size: 18px; font-weight: 700; letter-spacing: .3px }
+.card{ background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.02)); border:1px solid rgba(255,255,255,.06); border-radius: 16px; padding: 20px; box-shadow: 0 6px 24px rgba(0,0,0,.25); }
+.grid{ display:grid; grid-template-columns: 1fr; gap:16px }
+@media(min-width: 920px){ .grid{ grid-template-columns: 1.2fr .8fr } }
+.label{ font-size: 12px; color: var(--muted); margin-bottom:6px }
+.input, .select, .textarea{ width: 100%; padding: 10px 12px; border-radius: 10px; background: #0f1524; border:1px solid rgba(255,255,255,.08); color: var(--text); outline: none }
+.textarea{ min-height: 80px; resize: vertical }
+.row{ display:grid; gap:12px; grid-template-columns: 1fr }
+@media(min-width:680px){ .row{ grid-template-columns: 1fr 1fr }}
+.button{ display:inline-flex; align-items:center; justify-content:center; padding: 10px 14px; border-radius: 10px; background: linear-gradient(135deg, var(--accent), var(--accent2)); color:#0b0f17; font-weight:700; border:none; cursor:pointer; box-shadow: 0 8px 24px rgba(96,165,250,.35) }
+.button.secondary{ background:transparent; color: var(--text); border:1px solid rgba(255,255,255,.12) }
+.help{ font-size: 12px; color: var(--muted) }
+.preview{ width: 100%; border-radius: 12px; border:1px solid rgba(255,255,255,.08); background:#0a0f1a; aspect-ratio: 16/9; display:flex; align-items:center; justify-content:center; color: var(--muted) }
+.badge{ font-size: 11px; background: rgba(110,231,183,.12); color:#a7f3d0; padding:4px 8px; border-radius:999px; border:1px solid rgba(110,231,183,.25) }
+.hr{ height:1px; background: rgba(255,255,255,.06); margin: 16px 0 }
+.small{ font-size: 12px; color: var(--muted) }
+.flex{ display:flex; gap:10px; align-items:center; flex-wrap: wrap }
+.footer{ margin-top: 16px; display:flex; justify-content: space-between; align-items:center; gap: 12px }
+.link{ color: var(--accent2); text-decoration:none }
